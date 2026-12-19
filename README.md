@@ -4,7 +4,7 @@
 
 [![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)](https://github.com/smonroe6)
 
-[![Stephen's Recently Played Songs](https://spotify-recently-played-readme.vercel.app/api?user=spiderlaxboy18&unique=true)](https://open.spotify.com/user/spiderlaxboy18)
+[![Stephen's Recently Played Songs] (https://spotify-recently-played.jeffreyca.workers.dev/svg?user=spiderlaxboy18)
 
 <!--
 **smonroe6/smonroe6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
